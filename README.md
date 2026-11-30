@@ -25,6 +25,16 @@ An end-to-end AWS environment provisioned entirely with Terraform: a user-manage
 
 > The source code is private because it contains infrastructure and security details.
 > I'm happy to give reviewers temporary access or walk through it live during an interview.
+> Showcase: [aws-terraform-cloudhsm-pki](https://github.com/MahbubHaq/aws-terraform-cloudhsm-pki)
+
+---
+
+### 🧩 More projects
+
+| Project | What it shows |
+|---|---|
+| [**spiffe-spire-lab**](https://github.com/MahbubHaq/spiffe-spire-lab) | Workload identity with SPIFFE/SPIRE on Kubernetes (kind). It is chained to an externally signed subordinate CA (no self-generated roots), uses mutual TLS with SPIFFE-ID authorization, and has a standards-validating PKI form, HTTPS and API-token tests, and 16 automated tests. |
+| [**hpc-monitoring-lab**](https://github.com/MahbubHaq/hpc-monitoring-lab) | HPC monitoring with Prometheus, Alertmanager and Grafana. It covers GPU (DCGM) and Slurm metrics, XDMoD-style usage reporting, facility telemetry (rack power, inlet temperature, coolant loop, PUE), fault-injection scenarios and an end-to-end alert test. *Showcase; source private.* |
 
 ---
 
@@ -32,6 +42,8 @@ An end-to-end AWS environment provisioned entirely with Terraform: a user-manage
 
 - **Cloud & IaC:** Terraform, AWS, Linux, systemd, Nginx
 - **Security:** PKI, HSM (CloudHSM, PKCS#11), TLS 1.2/1.3, certificate lifecycle, encryption at rest and in transit, secrets hygiene
+- **Workload identity & containers:** SPIFFE/SPIRE, Kubernetes (kind), Docker, mTLS
+- **Observability:** Prometheus, PromQL, Alertmanager, Grafana, node_exporter, DCGM GPU metrics, facility telemetry
 - **Scripting:** Python, PowerShell, Bash
 - **Process:** MOPs, change management, rollback planning, documentation
 
