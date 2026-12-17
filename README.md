@@ -33,7 +33,7 @@ An end-to-end AWS environment provisioned entirely with Terraform: a user-manage
 
 | Project | What it shows |
 |---|---|
-| [**spiffe-spire-lab**](https://github.com/MahbubHaq/spiffe-spire-lab) | Workload identity with SPIFFE/SPIRE on Kubernetes (kind). It is chained to an externally signed subordinate CA (no self-generated roots), uses mutual TLS with SPIFFE-ID authorization, and has a standards-validating PKI form, HTTPS and API-token tests, and 16 automated tests. |
+| [**spiffe-spire-lab**](https://github.com/MahbubHaq/spiffe-spire-lab) | Workload identity with SPIFFE/SPIRE on Kubernetes (kind). It is chained to an externally signed subordinate CA (no self-generated roots), uses mutual TLS with SPIFFE-ID authorization, and has a standards-validating PKI form, HTTPS and API-token tests, and 16 automated tests. *Showcase; source private.* |
 | [**hpc-monitoring-lab**](https://github.com/MahbubHaq/hpc-monitoring-lab) | HPC monitoring with Prometheus, Alertmanager and Grafana. It covers GPU (DCGM) and Slurm metrics, XDMoD-style usage reporting, facility telemetry (rack power, inlet temperature, coolant loop, PUE), fault-injection scenarios and an end-to-end alert test. *Showcase; source private.* |
 
 ---
